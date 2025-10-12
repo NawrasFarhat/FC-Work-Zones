@@ -25,30 +25,30 @@ It extracts ten **Volatility Measures (VM1–VM10)**, classifies drivers using *
 
 ## 🧩 Framework Architecture
 
-### 1️⃣ Data Preprocessing
+### Data Preprocessing
 - Combined and cleaned multiple trajectory datasets.  
 - Filtered car trajectories and handled missing or extreme values.  
 - Normalized data using `StandardScaler` and `MinMaxScaler`.
 
-### 2️⃣ Feature Extraction (Volatility Measures)
+### Feature Extraction (Volatility Measures)
 - Computed 10 volatility measures (VM1–VM10) capturing speed, acceleration, and positional variability.  
 - Higher volatility = aggressive driving; lower volatility = conservative and smoother driving.
 
-### 3️⃣ Driver Behavior Classification
+### Driver Behavior Classification
 - Applied **K-Means Clustering** to identify three driver types:  
   - 🟦 **Conservative:** steady, low-speed, cautious behavior.  
   - 🟩 **Normal:** balanced and rule-compliant driving.  
   - 🟥 **Aggressive:** frequent acceleration/deceleration and risky maneuvers.  
 - Visualized clusters using **Radar Charts** and **PCA Scatter Plots**.
 
-### 4️⃣ Fuel Consumption Estimation
+### Fuel Consumption Estimation
 - Estimated fuel consumption per driver using physics-based equations dependent on:
   - Longitudinal velocity  
   - Acceleration  
   - Distance traveled per frame  
 - Data was aggregated by driver and infrastructure type (intersection / roundabout).
 
-### 5️⃣ Predictive Modeling
+### Predictive Modeling
 Developed and compared three regression models for **fuel consumption prediction**:
 
 | Model | Library | Description | R² Score | MSE |
