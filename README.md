@@ -41,7 +41,7 @@ It extracts ten Volatility Measures (VM1–VM10), classifies drivers using K-Mea
   - 🟥 **Aggressive:** frequent acceleration/deceleration and risky maneuvers.  
 - Visualized clusters using **Radar Charts** and **PCA Scatter Plots**.
 
-### 44. Fuel Consumption Estimation
+### 4. Fuel Consumption Estimation
 - Estimated fuel consumption per driver using physics-based equations dependent on:
   - Longitudinal velocity  
   - Acceleration  
