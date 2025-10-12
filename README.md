@@ -1,4 +1,5 @@
-# 🚗 FC-Work-Zones: Fuel Consumption & Driver Behavior Prediction using Machine Learning and Neural Networks
+#FC-Work-Zones
+# 🚗 Fuel Consumption & Driver Behavior Prediction using Machine Learning and Neural Networks
 
 This project analyzes **driver behavior** and its impact on **fuel consumption** using real trajectory data, volatility-based features, and advanced machine learning models.  
 By integrating behavioral clustering with regression and deep learning models, this framework provides valuable insights into how driving patterns affect energy efficiency across different infrastructures such as **roundabouts** and **intersections**.
