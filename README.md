@@ -19,7 +19,7 @@ under the supervision of **Dr. Huthaifa Al-Ashqar** (Arab American University).
 ## 📘 Overview
 
 The project aims to identify different driver behaviors and predict fuel consumption based on vehicle trajectory data.  
-It extracts ten **Volatility Measures (VM1–VM10)**, classifies drivers using **K-Means clustering**, and applies multiple regression models — including **Random Forest**, **Linear Regression**, and **Neural Networks (TensorFlow/Keras)** — to estimate individual fuel consumption.
+It extracts ten Volatility Measures (VM1–VM10), classifies drivers using K-Means clustering, and applies multiple regression models — including Random Forest, Linear Regression, and Neural Networks (TensorFlow/Keras) — to estimate individual fuel consumption.
 
 ---
 
@@ -30,7 +30,7 @@ It extracts ten **Volatility Measures (VM1–VM10)**, classifies drivers using *
 - Filtered car trajectories and handled missing or extreme values.  
 - Normalized data using `StandardScaler` and `MinMaxScaler`.
 
-### 2.Feature Extraction (Volatility Measures)
+### 2. Feature Extraction (Volatility Measures)
 - Computed 10 volatility measures (VM1–VM10) capturing speed, acceleration, and positional variability.  
 - Higher volatility = aggressive driving; lower volatility = conservative and smoother driving.
 
