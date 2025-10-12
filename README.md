@@ -10,7 +10,7 @@ By integrating behavioral clustering with regression and deep learning models, t
 
 This research project was developed by:  
 **🧑‍💻 Nawras Farhat** & **👩‍💻 Asala Asdat**  
-under the supervision of **Dr. Huthaifa Al-Ashqar** (Arab American University – College of Information Technology).  
+under the supervision of **Dr. Huthaifa Al-Ashqar** (Arab American University).  
 
 📄 The team is currently preparing a **research paper** based on this work, which will be **published soon** in an academic journal.
 
